@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --background:      #f8fafc;     /* slate-50 */
+  --foreground:      #1a1a1a;
+  --surface:         #ffffff;     /* crisp white */
+  --border:          #e2e8f0;     /* slate-200 */
+  --primary:         #06b6d4;     /* Digital Twin Electric Cyan */
+  --primary-dark:    #0891b2;     /* cyan-600 */
+  --primary-light:   #ecfeff;     /* cyan-50 */
+  --text:            #1e293b;     /* slate-800 */
+  --muted:           #64748b;     /* slate-500 */
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --color-brand:          #06b6d4;
+  --color-brand-dark:     #0891b2;
+  --color-brand-light:    #ecfeff;
+  --color-secondary:      #808080;
+  --color-surface:        #ffffff;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+/* Custom Scrollbar for Digital Twin */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #06b6d4;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #0891b2;
+}
